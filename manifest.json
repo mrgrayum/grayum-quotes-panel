@@ -12,11 +12,11 @@
     "sha256": "4ea67d49e1acc6a99d6340d6e9a0f9ca66cbd4b917f25e36691e642758a2d49d"
   },
   "firmware": {
-    "version": "0.1.14",
+    "version": "0.1.15",
     "file": "daily_quote_panel.bin",
     "url": "https://mrgrayum.github.io/grayum-quotes-panel/daily_quote_panel.bin",
-    "sha256": "273053a14c910770218f0780ac014c75cdf62217983bc067a52f30bbbcf913d9",
-    "note": "v0.1.14 (built 2026-11-24): on a power-on boot the setup network now opens AFTER the wake \u2014 paint, WiFi join, clock sync, check-in, firmware update \u2014 instead of before it, so the panel phones home within the first minute and the setup window follows. Includes the v0.1.13 no-advance settings paint fix and everything in v0.1.12. The firmware channel reads only version + url; sha256/sizeBytes recorded for verification.",
-    "sizeBytes": 1307616
+    "sha256": "cf8e9d7347f1eb2b6f3997de0f88384d35b21cec09da364b2d21ae2463ca972d",
+    "note": "v0.1.15 (built 2026-12-15): software centering offset in renderQuote only \u2014 the whole quote image (both styles, signature and underline included; not the version splash) shifts by styleOffX/styleOffY from NVS, compiled-in defaults -10/0 px (this panel sits ~2 mm right of center in its mat window), adjustable via remote config style.offsetX [-60,60] / style.offsetY [-40,40] with a repaint planted on change. Everything else identical to v0.1.14. The firmware channel reads only version + url; sha256/sizeBytes recorded for verification.",
+    "sizeBytes": 1307952
   }
 }
